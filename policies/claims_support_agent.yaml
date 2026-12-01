@@ -1,0 +1,54 @@
+agent_name: claims_support_agent
+display_name: Claims Support Agent
+purpose: answer_basic_claim_status_questions
+
+allowed_actions:
+  - read
+  - summarize
+
+blocked_actions:
+  - update
+  - delete
+  - export
+  - send_email
+
+allowed_data_tags:
+  - support_safe
+  - identifier
+
+blocked_data_tags:
+  - PII
+  - PHI
+  - financial
+  - restricted
+
+ttl_minutes: 15
+max_rows: 10
+
+approval_required_for:
+  - external_share
+  - bulk_query
+  - appeal_recommendation
+
+risk_model:
+  max_score: 100
+  action_blocked_score: 100
+
+  levels:
+    - name: low
+      min_score: 0
+    - name: medium
+      min_score: 25
+    - name: high
+      min_score: 60
+    - name: critical
+      min_score: 85
+
+  weights:
+    PHI: 30
+    PII: 25
+    financial: 20
+    restricted: 30
+    unknown: 10
+    identifier: 5
+    support_safe: 0

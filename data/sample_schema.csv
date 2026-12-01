@@ -1,0 +1,15 @@
+table_name,column_name,data_type,description
+claims,claim_id,string,Unique claim identifier
+claims,claim_status,string,Current status of the claim
+claims,denial_reason,string,Reason category for denied claim
+claims,diagnosis_code,string,Medical diagnosis code linked to claim
+claims,date_of_service,date,Date service was provided
+members,member_id,string,Unique member identifier
+members,member_name,string,Full member name
+members,dob,date,Date of birth
+members,email,string,Member email address
+payments,payment_amount,decimal,Amount paid for claim
+payments,payment_account,string,Payment account reference
+providers,provider_name,string,Healthcare provider name
+providers,npi,string,National provider identifier
+notes,internal_notes,string,Internal support notes

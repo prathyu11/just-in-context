@@ -1,0 +1,4 @@
+claim_id,claim_status,denial_reason,diagnosis_code,date_of_service,member_id,member_name,dob,email,payment_amount,payment_account,provider_name,npi,internal_notes
+CLM-1001,Denied,Missing prior authorization,E11.9,2026-06-18,M-5001,Anika Rao,1991-04-12,anika.rao@example.com,245.75,ACCT-8891,North Dallas Clinic,1234567890,Member called twice about appeal steps
+CLM-1002,Approved,Not applicable,I10,2026-06-20,M-5002,Ravi Menon,1988-11-03,ravi.menon@example.com,520.00,ACCT-4421,Irving Family Health,9876543210,Claim processed without escalation
+CLM-1003,Pending,Waiting for provider documents,J45.909,2026-06-25,M-5003,Meera Iyer,1995-02-19,meera.iyer@example.com,110.50,ACCT-1212,Plano Care Center,5555555555,Provider document request sent
